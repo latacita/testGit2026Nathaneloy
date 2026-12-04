@@ -1,8 +1,13 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Obregón de Souza, Nathan Eloy        %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(01)	git clone URL
+(02)	git Branch DatosPersonales; git switch DatosPersonales
+(03)	editar datosPrueba.txt
+(04)	editar bitacora.txt
+(05)	git add .; git commit -m "Paso 05" 	(He rehecho este commit porque había puesto mal el numero de los pasos, porque había entendido mal como se contaban, quizá aparezca despúes del commit del paso 9 al haberlo repetido)
