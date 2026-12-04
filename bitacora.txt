@@ -26,3 +26,6 @@
 (18)	git merge --ff-only Herramientas; git merge Herramientas	La fusión solo ff falla, asi que hago una fusión recursiva resolviendo los conflictos (en algún momento como estoy usando bloc de notas le he dado a ctrl-s en vez de ctrl-g y tenia en master el paso 05 que no debería)
 (19)	git merge --ff-only DatosPersonales; git merge DatosPersonales	La fusión solo ff falla, asi que hago una fusión recursiva resolviendo los conflictos
 (20)	edito bitácora; git add .; git commit -m "Paso 20"
+(21)	git tag "FusionTerminada"
+(22)	git push; git pull; git push; git push --tags	Hay cambios en el remoto asi que me los traigo con pull y como dan conflictos los resuelvo antes de volver a hacer un push
+(23)	edito la bitácora; git add.; git commit -m "Paso23"; git push
