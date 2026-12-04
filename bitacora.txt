@@ -11,3 +11,5 @@
 (07)	git Branch Herramientas; git switch Herramientas
 (08)	creado herramientas.txt
 (09)	git add .; git commit -m "Paso 09"
+(15)	git switch Herramientas
+(16)	git stash pop;git add .; git commit "Paso 16"

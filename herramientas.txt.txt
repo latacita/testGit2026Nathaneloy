@@ -2,3 +2,4 @@ Windows PowerShell
 Bloc de notas
 Explorador de archivos
 Navegador Brave para abrir PDFs y GitHub
+***
