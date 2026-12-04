@@ -5,4 +5,15 @@
 %%==================================================================%%
 
  Paso   Acción                       Notas
-====== ============================ ================================
+====== ============================ =======================================
+(01)	git clone URL
+(02)	git Branch DatosPersonales; git switch DatosPersonales
+(03)	editar datosPrueba.txt
+(04)	editar bitacora.txt
+(05)	git add .; git commit -m "Paso 05" 	(He rehecho este commit porque había puesto mal el numero de los pasos, porque había entendido mal como se contaban, quizá aparezca despúes del commit del paso 9 al haberlo repetido)
+(10)	Editado herramientas.txt
+(11)	git add .; git stash; git switch master
+(12)	git switch DatosPersonales; git push --set-upstream origin DatosPersonales
+(13)	Editado bitacora.txt	Se pueden hacer por ff en master ya que como en master no ha habido cambios (ya que aun no se ha hecho commit de la edición de esta bitácora), solo habría que mover el puntero a una de las dos ramas, ero una vez se vaya a fusionar la segunda, entonces será necesario fusión recursiva ya que en ambas se ha editado bitacora.txt en diferentes commits y se han editado las mismas líneas así que dará conflictos que tendrán que ser resueltos a mano.
+(14)	git add .; git commit -m "Paso 14"
+
