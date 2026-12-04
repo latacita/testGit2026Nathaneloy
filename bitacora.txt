@@ -6,3 +6,8 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+(05)	git add .; git commit -m "Paso 05"
+(06)	git switch master
+(07)	git Branch Herramientas; git switch Herramientas
+(08)	creado herramientas.txt
+(09)	git add .; git commit -m "Paso 09"
